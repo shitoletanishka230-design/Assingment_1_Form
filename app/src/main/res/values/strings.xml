@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Assingment_1</string>
+    <string name="todo" />
+    <string name="welcome_to_bitcode" />
+    <string name="enquiry_form" />
+    <string name="name" />
+    <string name="enter_name" />
+</resources>
